@@ -1,5 +1,8 @@
 # Motor de Busca em Código-Fonte (KMP vs. Ingênuo)
 
+**Autor:** Lucas Vinicius  
+**Repositório:** https://github.com/lucasviniciussilvaprofissional-hub/Algoritmo-Busca-Codigo
+
 Ferramenta de linha de comando (CLI) desenvolvida em Python para indexar repositórios públicos do GitHub localmente e realizar buscas literais exatas comparando o algoritmo **Knuth-Morris-Pratt (KMP)** e o algoritmo **Ingênuo (Força Bruta)**.
 
 ## Estrutura do Projeto
@@ -78,3 +81,7 @@ Com os 3 repositórios cadastrados, execute:
 python experiments/run_bench.py
 ```
 O script valida que ambos os algoritmos encontram exatamente as mesmas ocorrências e salva os arquivos `.csv` e `.png` dentro de `experiments/`.
+
+## Relatório Técnico
+
+A análise teórica de complexidade assintótica, a metodologia experimental e a discussão detalhada dos resultados estão disponíveis em [`RELATORIO.md`](RELATORIO.md).
