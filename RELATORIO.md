@@ -1,5 +1,10 @@
 # Relatório Técnico: Análise Comparativa entre os Algoritmos KMP e Ingênuo em Busca Literal de Código-Fonte
 
+**Integrante:** Lucas Vinicius  
+**Repositório GitHub:** https://github.com/lucasviniciussilvaprofissional-hub/Algoritmo-Busca-Codigo
+
+---
+
 ## 1. Introdução e Objetivo
 
 Este relatório apresenta o desenvolvimento, a validação e a análise experimental de um motor de busca literal em código-fonte de múltiplos repositórios Git. O objetivo central é comparar empiricamente e teoricamente o desempenho do algoritmo **Knuth-Morris-Pratt (KMP)** frente ao algoritmo **Ingênuo (Força Bruta)** medindo o número exato de comparações de caracteres em código-fonte real.
@@ -51,7 +56,7 @@ Mantendo o padrão fixo `"import os"` ($m = 9$, pré-processamento KMP = $8$ com
 | 2 repos (`click + flask`) | 3.088.407 | 51 | 8 | 3.190.633 | 3.190.641 | 3.203.752 | +0,41% |
 | 3 repos (`click + flask + requests`) | 4.655.144 | 59 | 8 | 4.783.096 | 4.783.104 | 4.798.440 | +0,32% |
 
-*(Visualização disponível em `experiments/grafico_corpus_N.png`.)*
+![Comparações vs. Tamanho do Corpus N](experiments/grafico_corpus_N.png)
 
 ### 4.2 Experimento 2: Variação do Comprimento ($m$) e Frequência do Padrão
 Utilizando o corpus completo dos 3 repositórios ($N = 4.655.144$ caracteres em $532$ arquivos):
@@ -63,7 +68,7 @@ Utilizando o corpus completo dos 3 repositórios ($N = 4.655.144$ caracteres em 
 | `"HTTPConnectionPool"` | longo / raro | 18 | 6 | 17 | 4.657.664 | 4.657.681 | 4.650.779 | -0,15% |
 | `"padrao_inexistente_teste_kmp"` | muito longo / ausente | 28 | 0 | 27 | 4.739.342 | 4.739.369 | 4.741.062 | +0,04% |
 
-*(Visualização disponível em `experiments/grafico_padrao_m.png`.)*
+![Comparações vs. Comprimento do Padrão m](experiments/grafico_padrao_m.png)
 
 ---
 
