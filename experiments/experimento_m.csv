@@ -1,0 +1,5 @@
+N_caracteres,arquivos,padrao,m,ocorrencias,kmp_preprocessamento,kmp_busca,kmp_total,naive_busca,economia_pct,categoria
+4655144,532,def ,4,4638,3,4735951,4735954,4766871,0.65,curto / frequente
+4655144,532,import os,9,59,8,4783096,4783104,4798440,0.32,médio / frequente
+4655144,532,HTTPConnectionPool,18,6,17,4657664,4657681,4650779,-0.15,longo / raro
+4655144,532,padrao_inexistente_teste_kmp,28,0,27,4739342,4739369,4741062,0.04,muito longo / ausente

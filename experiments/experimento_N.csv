@@ -1,0 +1,4 @@
+N_caracteres,arquivos,padrao,m,ocorrencias,kmp_preprocessamento,kmp_busca,kmp_total,naive_busca,economia_pct,cenario
+1604787,177,import os,9,29,8,1657995,1658003,1663885,0.35,1 repo (click)
+3088407,408,import os,9,51,8,3190633,3190641,3203752,0.41,2 repos (click + flask)
+4655144,532,import os,9,59,8,4783096,4783104,4798440,0.32,3 repos (click + flask + requests)
